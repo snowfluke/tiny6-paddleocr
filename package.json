@@ -19,7 +19,7 @@
     "build": "bun tools/build-wasm.ts && bun tools/build-web.ts",
     "test": "bun test",
     "check": "bun tools/check.ts det --wasm && bun tools/check.ts rec --wasm",
-    "typecheck": "bunx tsc --noEmit",
+    "typecheck": "bun check --no-script",
     "bench": "bun bench/run.ts",
     "bench:gemm": "bun tools/gemm-bench.ts",
     "ocr": "bun tools/ocr.ts",
@@ -32,7 +32,7 @@
     "build:web": "bun tools/build-web.ts"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
+    "@types/bun": "^1.5.0",
     "onnxruntime-node": "^1.29.0",
     "onnxruntime-web": "^1.29.0",
     "typescript": "^5.7.0"
